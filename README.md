@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi, I'm Nikhat Parveen 
 
-<!--
-**nikhatparveen1/nikhatparveen1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer interested in Web Development, Cloud Computing, and DevOps.
 
-Here are some ideas to get you started:
+I enjoy learning new technologies and applying them through hands-on projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tech Stack
+
+Languages: JavaScript, Python
+
+Frontend: React, Tailwind CSS
+
+Backend: Node.js, Express.js
+
+Database: MongoDB, Redis
+
+Cloud & DevOps: AWS, Docker, Terraform, Jenkins, Kubernetes, Linux
+
+What I've Been Building
+
+Zedexa V2 – Cloud deployment platform
+
+TeChat V2 – Real-time team communication application
+
+DevPulse – Application monitoring dashboard
+
+My Cloud Journey – Hands-on cloud and DevOps learning
+Connect With Me
+
+GitHub: @nikhatparveen1
+
+LinkedIn: @nikhatparveen1
+
+Docker Hub: @nikhatparveen1
