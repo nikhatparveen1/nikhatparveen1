@@ -1,6 +1,4 @@
-I'm a developer interested in Web Development, Cloud Computing, and DevOps.
-
-I enjoy learning new technologies and applying them through hands-on projects.
+I'm a developer interested in Web Development, Cloud Computing, and DevOps. I enjoy learning new technologies and applying them through hands-on projects.
 ### Tech Stack
 - **Languages:** JavaScript, Python
 - **Frontend:** React, Tailwind CSS
@@ -12,7 +10,6 @@ I enjoy learning new technologies and applying them through hands-on projects.
 - **TeChat V2** - Real-time team communication application
 - **DevPulse** - Application monitoring dashboard
 - **My Cloud Journey** - Hands-on cloud and DevOps learning
-
 ### Connect With Me
 - **LinkedIn:** [@nikhatparveen1](https://www.linkedin.com/in/nikhatparveen1/)
 - **Docker Hub:** [@nikhatparveen1](https://hub.docker.com/u/nikhatparveen1)
